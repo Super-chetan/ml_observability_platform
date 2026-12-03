@@ -1,0 +1,5 @@
+age,tenure_months,monthly_charges,churn
+20,1,50.0,0
+30,12,75.0,1
+40,24,90.0,0
+50,36,110.0,1

@@ -1,0 +1,1001 @@
+age,tenure_months,monthly_charges,total_charges,support_tickets,contract_type,payment_method,paperless_billing,churn
+49,32,64.88,2083.62,1,Month-to-month,Electronic check,No,1
+29,44,81.04,3537.48,0,Two year,Credit card,Yes,0
+35,31,54.41,1673.54,0,Month-to-month,Credit card,Yes,0
+24,41,25.32,1013.03,2,Two year,Bank transfer,No,0
+41,5,26.06,147.38,2,One year,Credit card,Yes,0
+29,46,35.86,1630.96,2,Month-to-month,Credit card,No,0
+65,25,87.33,2186.09,2,Month-to-month,Bank transfer,Yes,1
+27,51,32.11,1663.26,1,Month-to-month,Credit card,No,0
+31,37,45.19,1685.12,1,One year,Bank transfer,Yes,1
+58,52,90.31,4697.96,0,One year,Electronic check,Yes,0
+22,53,52.07,2749.03,2,Two year,Bank transfer,Yes,0
+58,10,65.49,645.31,2,Month-to-month,Credit card,No,0
+71,16,54.41,874.25,2,Month-to-month,Bank transfer,No,0
+46,11,51.23,569.64,1,Two year,Electronic check,Yes,0
+18,31,86.05,2665.17,1,Month-to-month,Credit card,Yes,1
+64,7,88.37,603.26,2,One year,Credit card,Yes,0
+23,43,46.93,1993.42,1,One year,Credit card,Yes,0
+30,27,60.13,1618.2,1,One year,Bank transfer,Yes,0
+47,59,92.4,5441.23,1,Month-to-month,Electronic check,No,0
+58,34,78.82,2698.52,2,One year,Electronic check,Yes,0
+67,58,72.71,4239.37,2,Two year,Credit card,Yes,0
+37,47,40.29,1863.7,1,Two year,Credit card,No,0
+65,1,42.18,44.55,1,Month-to-month,Electronic check,No,0
+26,23,66.51,1568.4,3,One year,Credit card,Yes,0
+69,30,75.46,2285.48,1,One year,Bank transfer,No,0
+47,32,67.0,2138.09,0,Month-to-month,Electronic check,Yes,1
+69,23,60.89,1415.56,1,Two year,Electronic check,No,0
+52,27,70.83,1915.04,2,One year,Credit card,Yes,0
+62,4,49.07,200.14,2,Month-to-month,Credit card,Yes,0
+26,53,92.36,4921.87,2,Month-to-month,Credit card,Yes,1
+37,10,64.69,634.34,0,Month-to-month,Credit card,Yes,1
+28,30,75.08,2269.56,4,Month-to-month,Electronic check,Yes,1
+30,43,75.7,3244.54,3,Two year,Electronic check,Yes,0
+49,2,42.58,92.96,0,One year,Electronic check,No,0
+61,16,80.33,1283.76,2,Month-to-month,Credit card,No,1
+41,44,39.12,1722.31,2,Month-to-month,Credit card,Yes,0
+18,39,57.94,2297.66,3,Two year,Credit card,Yes,0
+59,2,36.88,62.92,0,One year,Electronic check,Yes,0
+27,11,57.59,658.47,1,One year,Electronic check,No,0
+65,23,64.92,1482.12,0,Two year,Electronic check,No,0
+26,35,84.01,2940.79,0,Two year,Electronic check,Yes,0
+54,12,64.89,797.78,2,Two year,Bank transfer,Yes,0
+37,33,85.18,2812.01,3,Month-to-month,Bank transfer,Yes,0
+53,50,54.58,2733.29,1,Month-to-month,Bank transfer,Yes,0
+46,4,36.19,144.04,1,Month-to-month,Credit card,Yes,1
+25,44,78.45,3451.91,1,Month-to-month,Electronic check,No,0
+28,32,67.41,2170.61,1,Month-to-month,Electronic check,Yes,0
+70,31,31.31,981.47,3,Month-to-month,Credit card,Yes,0
+57,40,53.96,2148.41,2,One year,Bank transfer,Yes,0
+56,17,51.55,887.93,2,Two year,Bank transfer,Yes,0
+64,17,36.43,625.19,1,Two year,Credit card,No,0
+27,31,63.82,1991.04,1,Month-to-month,Electronic check,Yes,0
+70,26,36.71,964.36,0,Two year,Credit card,Yes,0
+36,43,55.19,2382.63,0,Two year,Electronic check,Yes,0
+25,11,71.27,776.54,0,Month-to-month,Electronic check,No,1
+57,49,75.65,3695.77,3,One year,Bank transfer,Yes,1
+33,23,72.81,1685.77,3,Month-to-month,Bank transfer,No,1
+62,34,90.36,3075.91,1,One year,Credit card,Yes,0
+18,39,38.87,1534.47,0,Two year,Credit card,Yes,0
+70,53,50.26,2678.78,2,Two year,Bank transfer,Yes,0
+60,25,35.98,923.69,1,Month-to-month,Electronic check,Yes,1
+30,31,92.0,2848.05,0,Month-to-month,Electronic check,No,0
+35,44,62.86,2762.27,0,One year,Electronic check,No,0
+29,15,69.83,1049.01,0,Month-to-month,Electronic check,Yes,1
+69,40,50.24,1997.55,3,One year,Credit card,No,0
+33,8,25.57,215.96,3,Month-to-month,Credit card,Yes,1
+51,20,28.73,607.98,1,Month-to-month,Electronic check,Yes,0
+47,12,91.03,1104.81,2,Month-to-month,Bank transfer,Yes,1
+42,50,91.09,4575.04,3,One year,Credit card,No,0
+54,18,48.71,868.6,1,Month-to-month,Bank transfer,No,0
+37,8,74.56,610.68,3,Two year,Credit card,Yes,0
+68,48,70.65,3396.43,1,One year,Bank transfer,No,0
+53,24,66.01,1562.48,0,Month-to-month,Credit card,Yes,0
+48,40,73.65,2944.54,0,Two year,Credit card,No,0
+28,30,62.92,1876.9,2,One year,Bank transfer,Yes,0
+69,59,30.66,1832.04,0,Two year,Credit card,No,0
+57,49,54.87,2654.37,0,Month-to-month,Bank transfer,Yes,0
+38,13,92.34,1191.81,0,Month-to-month,Credit card,Yes,1
+45,59,31.14,1840.19,2,Two year,Electronic check,Yes,0
+26,29,25.32,721.04,2,Month-to-month,Credit card,Yes,0
+40,21,56.83,1213.62,2,One year,Credit card,No,0
+44,48,60.09,2902.05,1,One year,Electronic check,No,0
+69,41,58.38,2400.76,0,One year,Electronic check,No,0
+41,54,77.04,4153.07,2,Month-to-month,Bank transfer,Yes,0
+64,47,66.38,3105.75,3,One year,Electronic check,No,0
+65,49,71.6,3514.23,1,One year,Electronic check,No,0
+55,23,71.52,1652.97,2,Month-to-month,Bank transfer,Yes,0
+40,55,62.33,3433.66,6,Month-to-month,Credit card,No,1
+27,7,64.37,449.18,3,Two year,Bank transfer,Yes,0
+63,11,58.91,655.01,2,Month-to-month,Credit card,No,0
+20,45,45.36,2035.44,1,One year,Electronic check,Yes,0
+36,16,60.76,978.63,4,One year,Credit card,Yes,0
+65,32,65.22,2092.68,6,Two year,Bank transfer,Yes,1
+46,59,29.71,1750.71,1,One year,Credit card,No,0
+29,24,58.86,1398.98,2,Two year,Bank transfer,Yes,0
+28,17,44.99,756.54,3,Month-to-month,Electronic check,Yes,1
+67,32,80.73,2590.57,2,Month-to-month,Credit card,No,1
+48,27,91.14,2468.82,3,One year,Electronic check,Yes,0
+53,27,86.43,2348.11,1,Month-to-month,Electronic check,No,1
+46,16,94.1,1504.15,1,One year,Credit card,No,0
+21,31,35.52,1090.01,0,One year,Electronic check,No,0
+37,43,44.19,1881.97,0,Month-to-month,Credit card,Yes,0
+38,2,37.42,76.89,3,Month-to-month,Electronic check,No,0
+65,22,44.11,1005.9,1,One year,Bank transfer,No,0
+32,35,87.63,3056.04,0,One year,Credit card,Yes,0
+23,27,79.73,2157.11,0,Month-to-month,Electronic check,Yes,0
+23,52,38.14,1971.94,2,Two year,Credit card,No,0
+69,18,94.35,1717.11,3,Month-to-month,Credit card,No,1
+24,55,74.89,4117.98,2,Month-to-month,Credit card,Yes,0
+42,43,28.55,1257.42,1,Month-to-month,Bank transfer,Yes,1
+57,16,87.7,1407.49,1,Month-to-month,Electronic check,Yes,1
+55,30,75.02,2247.27,0,Month-to-month,Credit card,Yes,0
+64,31,74.23,2298.94,1,Two year,Credit card,No,0
+25,29,61.73,1760.71,1,Month-to-month,Credit card,Yes,0
+55,47,53.4,2508.82,0,Month-to-month,Credit card,No,0
+22,35,70.82,2491.55,1,One year,Electronic check,No,0
+70,10,45.95,452.85,3,Month-to-month,Electronic check,No,1
+41,43,45.54,1960.58,1,One year,Bank transfer,Yes,0
+53,55,43.18,2363.19,3,One year,Electronic check,Yes,0
+33,48,81.76,3923.64,2,Month-to-month,Credit card,No,0
+52,14,47.82,660.42,3,One year,Credit card,Yes,0
+21,28,75.62,2132.67,1,Month-to-month,Credit card,Yes,1
+36,57,52.45,2975.71,1,Month-to-month,Credit card,Yes,0
+31,13,53.74,696.37,1,One year,Bank transfer,No,0
+64,1,55.94,104.55,2,Month-to-month,Credit card,No,0
+21,22,43.81,969.11,0,Month-to-month,Electronic check,No,0
+64,5,63.54,317.32,1,Month-to-month,Electronic check,Yes,1
+55,35,70.06,2442.57,1,Month-to-month,Electronic check,No,0
+47,53,31.94,1689.09,0,Month-to-month,Credit card,Yes,0
+40,24,29.42,703.85,1,Month-to-month,Electronic check,Yes,0
+39,15,88.18,1343.96,2,Month-to-month,Bank transfer,No,1
+39,29,33.7,996.99,0,Two year,Credit card,Yes,0
+35,26,29.81,799.34,0,Month-to-month,Bank transfer,No,0
+41,19,65.39,1221.67,4,One year,Credit card,Yes,1
+61,17,92.88,1576.13,0,One year,Bank transfer,Yes,0
+48,26,43.07,1094.3,0,One year,Electronic check,Yes,0
+54,16,33.22,576.2,1,One year,Credit card,Yes,0
+25,22,48.51,1074.21,2,Month-to-month,Bank transfer,Yes,1
+38,39,74.67,2898.53,1,Month-to-month,Electronic check,No,1
+45,2,30.14,52.27,3,Two year,Bank transfer,Yes,0
+29,48,45.11,2182.34,0,One year,Bank transfer,No,0
+23,51,86.64,4359.84,3,Two year,Credit card,No,0
+67,25,56.42,1393.23,1,Two year,Credit card,Yes,0
+40,40,91.23,3636.79,2,Month-to-month,Electronic check,Yes,0
+43,24,84.15,1989.73,3,Month-to-month,Bank transfer,Yes,1
+36,15,38.77,593.48,1,Month-to-month,Electronic check,Yes,1
+31,15,65.29,965.63,3,Two year,Credit card,Yes,0
+56,54,27.68,1489.49,0,Month-to-month,Bank transfer,No,0
+21,40,86.57,3475.77,2,One year,Credit card,Yes,0
+32,5,59.49,301.28,5,Month-to-month,Credit card,Yes,1
+67,34,93.04,3180.46,1,Two year,Credit card,No,0
+41,56,52.61,2977.33,0,Month-to-month,Credit card,No,0
+70,8,54.26,438.43,2,Month-to-month,Bank transfer,Yes,1
+31,42,34.06,1431.64,3,One year,Bank transfer,Yes,1
+65,49,70.4,3470.34,3,Month-to-month,Bank transfer,Yes,1
+67,3,69.98,172.16,1,Month-to-month,Credit card,No,0
+42,47,42.07,1966.86,1,One year,Credit card,No,0
+38,3,82.74,250.01,0,One year,Credit card,Yes,1
+18,46,42.03,1905.93,1,One year,Credit card,No,0
+70,16,42.45,686.68,2,Month-to-month,Credit card,No,0
+65,17,77.37,1333.46,1,One year,Credit card,No,0
+68,48,33.92,1621.25,1,Month-to-month,Electronic check,Yes,1
+47,12,40.63,468.22,0,Month-to-month,Credit card,No,0
+71,22,46.48,1019.59,1,Month-to-month,Electronic check,No,1
+29,18,25.08,450.59,2,Two year,Credit card,Yes,0
+58,52,25.66,1314.8,1,Month-to-month,Bank transfer,Yes,0
+45,9,48.71,407.4,2,Month-to-month,Credit card,No,0
+63,24,41.61,980.96,0,Two year,Credit card,Yes,0
+51,53,56.05,2938.73,1,Two year,Bank transfer,Yes,0
+42,16,54.56,863.78,3,Two year,Electronic check,Yes,0
+54,30,51.17,1542.36,5,Month-to-month,Credit card,No,0
+56,18,34.77,642.17,1,Month-to-month,Electronic check,Yes,0
+27,35,66.73,2360.62,3,One year,Bank transfer,Yes,0
+70,25,73.99,1840.26,3,Month-to-month,Credit card,Yes,0
+21,24,31.19,729.13,0,One year,Credit card,Yes,0
+61,47,83.67,3932.34,0,One year,Electronic check,Yes,0
+19,56,31.4,1725.15,0,Month-to-month,Credit card,Yes,0
+33,26,36.51,936.2,0,Month-to-month,Electronic check,Yes,1
+22,1,28.2,38.74,2,One year,Credit card,Yes,0
+22,27,42.58,1129.6,1,Two year,Credit card,Yes,0
+54,26,41.88,1072.57,2,Month-to-month,Electronic check,Yes,1
+36,57,62.44,3549.25,2,One year,Electronic check,No,0
+69,24,82.95,1983.66,2,One year,Credit card,Yes,0
+32,19,41.36,825.27,0,One year,Credit card,Yes,0
+46,33,54.77,1798.55,3,Month-to-month,Bank transfer,Yes,1
+35,46,62.87,2895.0,1,One year,Credit card,No,0
+41,32,57.22,1832.44,0,Month-to-month,Electronic check,Yes,0
+64,11,81.6,892.03,1,Two year,Electronic check,Yes,1
+70,13,25.12,320.46,2,One year,Bank transfer,No,0
+34,23,41.26,960.49,0,Month-to-month,Electronic check,No,0
+24,17,46.14,792.66,0,One year,Bank transfer,No,0
+25,59,82.15,4842.9,0,Month-to-month,Credit card,No,0
+38,51,35.76,1844.6,3,Month-to-month,Bank transfer,Yes,0
+28,36,58.82,2122.44,0,Month-to-month,Credit card,Yes,0
+60,37,79.15,2920.93,1,Month-to-month,Electronic check,Yes,1
+50,14,61.1,865.65,1,Month-to-month,Credit card,No,0
+61,27,70.21,1908.92,3,Two year,Electronic check,Yes,0
+68,8,76.17,595.38,2,Month-to-month,Credit card,No,0
+57,21,51.55,1083.54,1,One year,Electronic check,Yes,1
+63,22,31.95,701.4,2,Month-to-month,Credit card,Yes,1
+41,45,75.75,3447.55,0,Two year,Credit card,No,0
+40,14,33.12,475.12,1,Two year,Electronic check,No,0
+39,50,45.12,2250.15,1,Month-to-month,Electronic check,Yes,0
+44,58,72.37,4203.77,2,One year,Electronic check,Yes,0
+30,9,82.71,775.2,6,Two year,Credit card,No,0
+20,31,46.9,1435.94,1,Month-to-month,Electronic check,No,1
+58,35,82.21,2890.43,4,Month-to-month,Electronic check,Yes,1
+35,5,29.88,164.94,1,Month-to-month,Credit card,Yes,0
+19,38,46.8,1772.78,4,One year,Electronic check,No,0
+43,16,72.03,1168.99,0,Month-to-month,Credit card,Yes,0
+20,43,83.75,3596.51,0,Month-to-month,Credit card,Yes,0
+34,19,58.49,1117.3,0,Month-to-month,Credit card,Yes,0
+68,12,53.39,653.17,2,Month-to-month,Electronic check,No,1
+20,32,82.17,2623.71,0,Two year,Electronic check,Yes,0
+42,3,30.58,90.29,1,Month-to-month,Bank transfer,Yes,0
+33,51,84.47,4321.8,1,Month-to-month,Electronic check,Yes,0
+47,14,68.19,948.98,3,Two year,Bank transfer,No,0
+24,57,83.89,4757.27,0,Month-to-month,Electronic check,Yes,1
+46,22,73.71,1602.58,0,Two year,Bank transfer,Yes,0
+60,3,27.5,104.85,1,One year,Credit card,Yes,0
+40,17,71.82,1221.97,1,One year,Bank transfer,Yes,0
+70,44,53.29,2357.47,1,Month-to-month,Electronic check,Yes,0
+66,58,50.7,2934.94,3,Month-to-month,Electronic check,No,1
+38,47,27.88,1278.26,0,Month-to-month,Bank transfer,Yes,0
+43,51,54.72,2781.7,4,Month-to-month,Credit card,Yes,0
+51,38,43.23,1624.64,1,Month-to-month,Credit card,Yes,0
+64,13,32.17,418.73,1,Month-to-month,Credit card,No,1
+25,32,87.72,2822.18,0,Month-to-month,Electronic check,Yes,0
+26,51,47.07,2399.19,0,Two year,Electronic check,No,0
+34,54,54.8,2935.98,0,Month-to-month,Credit card,Yes,0
+47,7,34.9,237.3,1,Month-to-month,Electronic check,Yes,0
+18,2,75.25,153.42,1,Month-to-month,Credit card,No,1
+62,38,51.5,1957.73,0,Month-to-month,Bank transfer,No,0
+58,43,86.27,3701.97,3,One year,Bank transfer,Yes,1
+57,35,61.23,2139.65,1,Month-to-month,Credit card,Yes,0
+34,17,85.38,1466.74,1,Two year,Electronic check,No,0
+56,36,35.01,1265.21,1,One year,Electronic check,Yes,0
+63,22,36.45,784.16,1,Month-to-month,Electronic check,No,0
+57,34,46.09,1547.7,1,Month-to-month,Electronic check,Yes,1
+57,4,36.3,153.06,0,Month-to-month,Bank transfer,Yes,0
+70,24,77.59,1874.71,1,Two year,Credit card,Yes,0
+53,45,77.8,3519.86,2,Month-to-month,Credit card,No,0
+43,37,40.54,1505.22,0,One year,Electronic check,Yes,1
+49,44,31.17,1378.29,1,One year,Electronic check,No,0
+29,49,52.97,2600.12,1,One year,Bank transfer,No,0
+26,25,40.64,1011.71,0,Two year,Electronic check,Yes,0
+29,28,40.53,1116.88,0,Two year,Credit card,Yes,0
+30,19,52.17,1003.84,1,One year,Electronic check,Yes,0
+33,27,55.93,1503.26,1,One year,Bank transfer,Yes,0
+67,12,83.91,1024.31,0,Month-to-month,Credit card,Yes,0
+68,39,89.6,3489.1,2,Month-to-month,Electronic check,Yes,1
+65,13,55.27,702.73,2,Month-to-month,Electronic check,No,1
+40,7,75.0,531.01,2,One year,Electronic check,Yes,1
+55,1,39.75,38.01,1,One year,Electronic check,Yes,0
+20,16,57.8,908.43,2,Month-to-month,Electronic check,No,0
+56,19,51.35,948.75,1,Month-to-month,Credit card,Yes,0
+60,7,64.55,458.6,2,One year,Electronic check,No,0
+19,30,52.59,1569.45,1,Month-to-month,Electronic check,Yes,0
+52,12,41.97,509.18,2,Month-to-month,Electronic check,No,1
+55,47,80.81,3802.33,1,Two year,Credit card,Yes,0
+53,49,30.81,1518.95,1,Month-to-month,Electronic check,Yes,0
+60,25,60.18,1502.5,2,Month-to-month,Electronic check,Yes,1
+69,48,89.6,4304.99,1,One year,Credit card,No,0
+55,51,37.69,1911.14,2,Month-to-month,Electronic check,No,0
+62,58,85.49,4980.19,4,Month-to-month,Credit card,Yes,0
+68,54,73.59,3967.68,0,Month-to-month,Credit card,No,0
+62,43,76.4,3303.75,1,Two year,Bank transfer,Yes,0
+67,38,34.03,1296.17,0,One year,Bank transfer,Yes,0
+49,14,29.66,427.13,0,Month-to-month,Electronic check,Yes,0
+33,54,42.33,2310.24,1,Month-to-month,Bank transfer,Yes,0
+39,48,49.83,2381.73,1,One year,Electronic check,Yes,0
+21,6,33.51,216.14,0,Two year,Bank transfer,Yes,0
+27,58,88.72,5139.29,3,Two year,Electronic check,Yes,1
+47,45,68.24,3077.6,1,Month-to-month,Credit card,No,0
+48,43,94.9,4077.92,2,One year,Electronic check,No,0
+53,1,89.11,93.81,1,Two year,Electronic check,Yes,0
+58,58,54.94,3169.08,1,Month-to-month,Credit card,Yes,0
+42,21,29.11,621.36,1,One year,Electronic check,Yes,0
+48,23,84.73,1936.59,1,Month-to-month,Bank transfer,Yes,0
+57,58,74.49,4327.55,2,Month-to-month,Bank transfer,No,0
+40,49,57.54,2821.25,0,Two year,Bank transfer,Yes,0
+71,53,81.1,4295.59,3,Month-to-month,Bank transfer,Yes,1
+35,11,48.08,543.27,2,Two year,Credit card,No,0
+71,19,93.57,1797.0,3,Month-to-month,Credit card,No,0
+22,43,55.53,2411.93,1,One year,Credit card,Yes,0
+35,16,70.88,1093.81,1,One year,Credit card,Yes,0
+36,56,73.5,4134.33,2,Two year,Electronic check,Yes,0
+37,2,67.15,137.46,1,Month-to-month,Electronic check,Yes,1
+36,43,59.2,2545.62,1,Two year,Electronic check,Yes,0
+25,39,74.6,2939.61,4,One year,Electronic check,Yes,0
+21,30,47.69,1455.61,1,Month-to-month,Credit card,Yes,1
+52,55,51.51,2859.08,1,One year,Bank transfer,Yes,0
+30,39,45.89,1784.21,1,Month-to-month,Credit card,Yes,0
+48,20,56.74,1150.11,1,Month-to-month,Credit card,No,0
+38,35,47.87,1647.16,2,One year,Credit card,Yes,0
+23,10,54.78,535.31,1,Month-to-month,Credit card,Yes,0
+71,26,83.8,2173.87,1,One year,Electronic check,Yes,1
+27,21,67.26,1410.3,0,One year,Electronic check,No,0
+52,24,91.18,2174.61,0,Two year,Credit card,No,0
+23,13,32.84,452.59,3,One year,Electronic check,No,1
+71,16,80.24,1284.46,0,One year,Credit card,Yes,0
+43,27,57.88,1547.47,1,Month-to-month,Electronic check,No,0
+32,37,87.21,3209.85,2,Month-to-month,Bank transfer,Yes,1
+46,22,45.82,1011.98,0,Month-to-month,Electronic check,Yes,0
+28,38,66.74,2532.49,1,Month-to-month,Bank transfer,Yes,0
+29,39,33.3,1307.63,0,Month-to-month,Electronic check,Yes,0
+51,18,71.5,1279.88,2,Month-to-month,Electronic check,Yes,0
+27,29,86.21,2509.97,2,Two year,Electronic check,No,0
+61,50,64.22,3229.74,2,Month-to-month,Bank transfer,No,0
+38,50,85.93,4285.91,1,One year,Electronic check,Yes,0
+36,6,90.29,554.36,0,Month-to-month,Electronic check,Yes,1
+48,13,76.73,1002.89,0,Month-to-month,Electronic check,Yes,1
+21,14,67.25,948.51,2,Month-to-month,Credit card,Yes,0
+64,1,81.84,64.35,4,Month-to-month,Electronic check,Yes,1
+47,38,73.64,2815.99,1,Month-to-month,Electronic check,Yes,1
+65,2,89.62,198.56,1,Month-to-month,Credit card,Yes,1
+66,44,82.6,3611.5,2,Two year,Bank transfer,No,0
+45,9,30.84,289.46,2,Two year,Electronic check,No,0
+35,40,54.46,2242.31,0,One year,Electronic check,No,0
+25,30,62.83,1885.56,1,Month-to-month,Electronic check,No,0
+43,48,84.73,4086.35,1,One year,Bank transfer,Yes,0
+64,44,25.12,1108.44,1,Two year,Bank transfer,No,0
+48,5,63.24,293.45,2,One year,Credit card,Yes,1
+56,6,28.39,187.85,3,Month-to-month,Bank transfer,No,0
+39,8,39.9,332.85,1,Month-to-month,Credit card,No,1
+47,55,62.02,3410.1,1,Month-to-month,Bank transfer,No,0
+24,10,62.29,619.77,1,Two year,Electronic check,Yes,0
+65,25,78.56,1936.43,2,One year,Electronic check,No,0
+65,31,78.44,2456.49,5,One year,Electronic check,Yes,1
+24,47,53.04,2525.8,3,Month-to-month,Credit card,Yes,1
+29,38,46.57,1764.24,0,Month-to-month,Bank transfer,Yes,0
+51,53,68.82,3654.06,3,One year,Electronic check,No,0
+71,53,56.79,2979.04,3,One year,Electronic check,Yes,0
+62,16,51.88,824.36,0,One year,Electronic check,Yes,0
+52,28,76.73,2156.71,2,Two year,Credit card,No,0
+57,55,77.45,4250.59,3,Two year,Credit card,Yes,0
+50,15,86.22,1284.41,1,Two year,Electronic check,Yes,0
+41,9,70.99,629.24,0,Two year,Bank transfer,No,0
+32,54,40.43,2184.99,0,One year,Bank transfer,Yes,0
+66,18,27.14,521.08,5,Two year,Bank transfer,No,1
+39,26,31.74,840.5,1,Month-to-month,Credit card,No,1
+44,59,36.08,2122.41,2,Month-to-month,Bank transfer,No,0
+32,16,93.03,1497.13,2,Month-to-month,Bank transfer,No,0
+66,48,84.76,4095.7,2,Month-to-month,Credit card,Yes,1
+38,16,83.73,1335.76,2,Two year,Electronic check,Yes,0
+19,43,56.33,2418.37,2,One year,Electronic check,Yes,0
+24,49,42.99,2121.13,0,One year,Electronic check,Yes,0
+43,7,76.31,534.62,1,Month-to-month,Credit card,No,1
+63,13,89.88,1177.53,1,Two year,Credit card,No,0
+50,29,41.95,1217.74,1,Month-to-month,Credit card,No,0
+50,24,83.46,2000.45,2,One year,Credit card,No,0
+49,13,89.88,1214.23,3,Two year,Credit card,Yes,0
+59,9,42.91,373.56,3,One year,Electronic check,No,0
+60,58,75.67,4383.58,1,Month-to-month,Bank transfer,Yes,0
+33,11,91.91,1020.44,2,Month-to-month,Electronic check,Yes,1
+41,42,56.44,2383.65,0,One year,Electronic check,Yes,0
+40,42,83.51,3506.59,1,One year,Electronic check,No,0
+64,34,47.9,1624.5,0,Two year,Bank transfer,Yes,0
+48,56,43.82,2454.66,2,Month-to-month,Electronic check,No,1
+64,3,82.45,242.82,2,Month-to-month,Electronic check,No,0
+57,32,94.47,3031.48,1,One year,Credit card,Yes,0
+25,33,57.02,1863.03,1,One year,Credit card,Yes,0
+42,2,33.73,62.88,1,One year,Credit card,No,0
+59,12,59.53,721.48,2,Month-to-month,Credit card,Yes,1
+54,20,72.53,1460.32,1,Month-to-month,Electronic check,Yes,1
+49,11,54.6,600.21,3,Month-to-month,Electronic check,No,1
+34,42,84.39,3556.27,1,Two year,Credit card,Yes,0
+41,8,40.79,291.01,1,Month-to-month,Credit card,Yes,0
+40,28,47.81,1338.5,1,Two year,Credit card,Yes,0
+50,57,56.83,3227.96,3,Two year,Electronic check,No,0
+21,56,56.24,3158.78,3,One year,Credit card,No,0
+30,30,69.28,2086.16,2,Month-to-month,Credit card,Yes,0
+25,17,31.21,556.83,5,Two year,Bank transfer,No,0
+27,34,63.02,2130.03,2,One year,Credit card,No,0
+41,7,75.25,499.88,1,Month-to-month,Credit card,No,0
+68,32,93.34,3007.97,1,Month-to-month,Electronic check,Yes,0
+49,14,27.73,388.8,1,One year,Bank transfer,Yes,0
+57,7,85.34,592.13,3,Two year,Electronic check,Yes,1
+57,28,28.7,815.42,0,Month-to-month,Bank transfer,Yes,0
+18,33,32.68,1050.06,0,Month-to-month,Electronic check,Yes,0
+42,12,51.76,612.08,2,One year,Electronic check,No,0
+30,47,27.69,1302.24,4,One year,Credit card,No,0
+47,14,81.92,1146.11,2,Month-to-month,Credit card,No,0
+37,31,37.57,1166.83,2,One year,Credit card,No,0
+49,37,56.73,2110.44,2,One year,Electronic check,Yes,0
+65,13,76.02,989.25,1,Month-to-month,Credit card,Yes,1
+22,58,41.18,2377.23,0,One year,Credit card,Yes,0
+23,42,27.18,1131.32,0,One year,Electronic check,Yes,0
+63,38,50.06,1908.61,2,Month-to-month,Credit card,Yes,0
+70,48,79.11,3817.57,4,Month-to-month,Credit card,No,0
+25,38,34.75,1317.82,2,One year,Credit card,No,0
+58,7,77.39,569.22,3,Month-to-month,Electronic check,Yes,1
+67,40,31.34,1247.59,1,Month-to-month,Credit card,No,0
+27,4,39.99,153.9,2,One year,Electronic check,Yes,1
+40,19,69.67,1324.22,4,Month-to-month,Electronic check,No,0
+32,40,78.04,3156.24,3,One year,Credit card,Yes,0
+67,53,43.38,2289.59,0,One year,Electronic check,No,0
+51,10,87.73,864.37,0,Month-to-month,Electronic check,Yes,0
+56,13,76.71,1013.25,1,Month-to-month,Electronic check,Yes,1
+43,52,76.28,3975.7,2,Month-to-month,Credit card,No,0
+58,57,79.34,4507.47,0,Month-to-month,Bank transfer,Yes,0
+35,49,92.28,4528.64,2,One year,Bank transfer,No,0
+62,31,29.76,936.96,1,One year,Electronic check,Yes,0
+50,59,70.96,4187.37,1,One year,Credit card,Yes,0
+37,12,94.35,1140.71,1,One year,Electronic check,No,0
+51,32,50.82,1630.07,3,Month-to-month,Bank transfer,Yes,0
+57,28,39.12,1092.49,1,Month-to-month,Electronic check,Yes,1
+58,25,63.85,1586.28,5,One year,Electronic check,No,1
+45,11,77.26,855.02,1,Month-to-month,Electronic check,Yes,1
+65,1,28.69,30.63,1,Month-to-month,Bank transfer,No,0
+31,12,51.18,604.09,2,One year,Electronic check,Yes,0
+24,37,64.83,2406.95,2,Month-to-month,Credit card,No,1
+33,52,47.96,2486.65,3,Two year,Electronic check,Yes,0
+46,47,76.01,3576.51,2,Two year,Electronic check,No,0
+36,13,31.69,440.24,2,Month-to-month,Credit card,Yes,1
+48,42,87.76,3671.49,3,Month-to-month,Credit card,No,0
+66,1,43.06,40.06,0,Month-to-month,Credit card,No,1
+19,55,35.28,1945.22,0,One year,Electronic check,No,0
+58,1,85.88,80.36,1,Two year,Credit card,No,0
+62,16,35.97,586.11,1,Two year,Electronic check,Yes,0
+36,17,93.27,1574.64,3,One year,Bank transfer,Yes,0
+52,47,83.44,3896.69,0,Month-to-month,Electronic check,Yes,0
+23,26,42.86,1097.96,0,Month-to-month,Credit card,No,0
+64,51,83.61,4256.55,1,Month-to-month,Bank transfer,Yes,0
+37,56,76.48,4303.85,2,One year,Electronic check,Yes,0
+45,39,73.18,2861.45,3,One year,Electronic check,Yes,0
+44,16,80.49,1261.84,3,One year,Credit card,Yes,0
+38,22,90.3,1968.29,4,Month-to-month,Electronic check,No,1
+41,51,30.21,1542.02,1,Month-to-month,Bank transfer,No,0
+69,35,26.76,949.25,2,Month-to-month,Bank transfer,Yes,0
+69,47,44.76,2089.13,0,One year,Credit card,Yes,0
+38,31,75.27,2338.47,4,Month-to-month,Bank transfer,No,0
+35,6,51.65,300.91,2,Month-to-month,Credit card,No,1
+18,2,79.4,159.06,1,Month-to-month,Electronic check,No,1
+62,30,57.99,1738.14,3,Month-to-month,Credit card,Yes,1
+22,48,70.2,3394.46,4,Two year,Credit card,Yes,0
+69,9,63.24,558.21,0,Month-to-month,Electronic check,Yes,1
+67,2,53.05,98.9,1,Month-to-month,Credit card,No,0
+28,43,34.95,1522.19,0,One year,Electronic check,Yes,0
+36,30,54.92,1642.8,5,Month-to-month,Bank transfer,Yes,1
+55,35,71.36,2511.0,1,Month-to-month,Bank transfer,Yes,0
+71,32,53.12,1682.39,3,Two year,Bank transfer,No,0
+47,42,30.23,1253.24,4,Two year,Credit card,No,0
+27,15,44.52,673.97,1,Month-to-month,Credit card,Yes,0
+23,48,90.49,4343.97,1,Month-to-month,Credit card,No,0
+55,25,71.89,1777.28,3,One year,Credit card,No,0
+65,34,65.11,2213.58,2,One year,Electronic check,No,0
+53,26,36.28,964.35,0,One year,Bank transfer,No,0
+33,24,59.18,1431.46,3,Month-to-month,Electronic check,Yes,0
+58,58,29.61,1730.88,6,One year,Credit card,No,0
+60,10,27.8,266.77,2,Two year,Electronic check,Yes,0
+25,51,28.8,1474.11,3,One year,Bank transfer,Yes,0
+55,49,62.4,3068.2,0,Month-to-month,Electronic check,No,0
+64,15,60.07,890.22,2,One year,Credit card,Yes,1
+25,25,62.57,1571.42,1,Month-to-month,Credit card,Yes,0
+45,2,61.13,104.48,0,One year,Electronic check,Yes,0
+51,33,85.74,2833.52,3,Two year,Electronic check,Yes,0
+54,36,52.83,1895.69,0,Month-to-month,Bank transfer,Yes,0
+61,58,78.8,4600.08,3,Month-to-month,Electronic check,Yes,1
+45,17,63.04,1065.25,0,One year,Bank transfer,Yes,0
+20,4,55.72,223.03,1,Month-to-month,Credit card,Yes,1
+21,58,53.55,3092.57,1,One year,Credit card,Yes,0
+24,22,66.26,1478.34,2,Month-to-month,Credit card,Yes,1
+59,54,47.8,2560.71,2,Month-to-month,Credit card,No,0
+21,41,70.59,2886.44,2,Month-to-month,Credit card,No,0
+26,11,33.43,340.72,3,Month-to-month,Credit card,No,1
+42,55,39.28,2141.04,0,Month-to-month,Credit card,Yes,0
+21,19,86.19,1648.05,0,Month-to-month,Credit card,Yes,1
+29,49,53.88,2647.36,0,Two year,Credit card,Yes,0
+23,23,87.15,2017.23,0,Two year,Bank transfer,Yes,0
+62,39,46.92,1842.14,0,Two year,Credit card,Yes,0
+71,53,80.45,4269.64,0,Month-to-month,Bank transfer,No,1
+46,33,94.21,3111.07,0,One year,Electronic check,No,0
+38,4,91.02,326.55,0,Month-to-month,Credit card,Yes,1
+59,17,84.03,1428.5,3,Month-to-month,Bank transfer,Yes,1
+33,18,77.31,1380.21,0,Month-to-month,Credit card,Yes,0
+27,39,61.82,2419.27,2,Month-to-month,Credit card,Yes,0
+23,46,41.19,1904.39,1,Month-to-month,Credit card,Yes,0
+51,54,32.94,1772.78,3,Month-to-month,Electronic check,No,1
+45,50,48.81,2428.51,1,One year,Electronic check,Yes,0
+69,17,62.11,1071.84,1,Month-to-month,Electronic check,Yes,0
+63,8,65.84,525.67,0,Month-to-month,Electronic check,No,0
+56,22,69.13,1509.79,2,Month-to-month,Bank transfer,No,0
+33,16,65.5,1062.35,0,Two year,Credit card,Yes,0
+60,9,42.41,388.82,0,Month-to-month,Bank transfer,Yes,0
+70,57,82.61,4728.78,1,Two year,Electronic check,Yes,0
+26,6,51.15,299.6,2,Two year,Electronic check,Yes,0
+21,27,73.4,1988.04,0,Two year,Credit card,No,0
+42,28,66.65,1873.61,0,One year,Electronic check,No,0
+26,46,37.53,1736.62,0,Two year,Bank transfer,No,0
+65,12,40.63,457.93,2,Month-to-month,Credit card,Yes,1
+59,19,79.53,1493.38,3,Month-to-month,Electronic check,No,1
+42,2,34.86,84.56,3,Month-to-month,Bank transfer,Yes,0
+69,24,45.0,1101.86,2,Month-to-month,Credit card,No,1
+47,24,25.54,612.44,0,Month-to-month,Credit card,Yes,0
+46,53,41.75,2212.7,2,One year,Electronic check,Yes,0
+49,17,58.66,1018.04,1,One year,Bank transfer,Yes,1
+61,32,93.1,2978.71,0,One year,Bank transfer,Yes,0
+66,8,91.87,741.92,0,Two year,Electronic check,Yes,0
+23,1,30.78,20.0,0,Two year,Electronic check,No,0
+60,42,52.84,2205.23,1,Month-to-month,Bank transfer,Yes,1
+20,24,27.37,645.08,1,Month-to-month,Electronic check,Yes,0
+36,1,57.71,67.89,2,One year,Bank transfer,Yes,0
+20,34,86.13,2935.25,2,Two year,Bank transfer,Yes,0
+42,25,28.84,750.09,1,Month-to-month,Bank transfer,No,1
+32,38,46.74,1773.89,1,One year,Bank transfer,Yes,0
+32,28,65.98,1836.69,1,One year,Electronic check,Yes,0
+71,16,76.74,1233.55,1,Two year,Electronic check,Yes,0
+64,42,66.03,2789.97,0,One year,Credit card,Yes,0
+32,54,82.83,4440.66,2,Month-to-month,Electronic check,Yes,1
+45,28,55.36,1572.07,0,Month-to-month,Credit card,No,0
+22,4,42.21,158.2,1,Month-to-month,Electronic check,No,0
+39,16,79.05,1257.94,0,Month-to-month,Electronic check,Yes,0
+56,24,89.42,2143.62,1,Two year,Credit card,Yes,0
+60,24,83.49,1997.25,1,Month-to-month,Credit card,Yes,0
+48,51,63.31,3219.97,2,Month-to-month,Credit card,Yes,0
+70,36,62.07,2219.91,0,Month-to-month,Electronic check,No,0
+42,51,52.81,2710.9,1,One year,Bank transfer,Yes,0
+33,54,47.22,2552.31,1,Month-to-month,Electronic check,No,0
+19,32,74.58,2390.81,1,Month-to-month,Electronic check,No,0
+47,9,61.55,554.88,0,One year,Bank transfer,No,0
+64,32,59.26,1879.26,2,Month-to-month,Credit card,No,0
+55,50,29.16,1477.22,2,Month-to-month,Electronic check,Yes,1
+41,18,58.88,1061.22,1,Month-to-month,Electronic check,No,0
+20,24,86.99,2086.34,0,One year,Bank transfer,Yes,0
+34,5,63.67,304.62,3,Two year,Bank transfer,Yes,0
+67,36,76.81,2771.9,5,One year,Electronic check,Yes,1
+43,43,51.01,2200.75,1,Month-to-month,Credit card,Yes,0
+53,13,58.73,737.88,3,Two year,Electronic check,No,0
+48,30,42.46,1291.63,3,Month-to-month,Credit card,Yes,0
+59,48,80.23,3863.15,3,Month-to-month,Bank transfer,No,0
+26,11,60.49,682.39,2,One year,Electronic check,Yes,0
+63,55,25.16,1388.91,2,Month-to-month,Bank transfer,Yes,0
+44,37,71.42,2626.41,3,One year,Credit card,Yes,1
+41,40,94.5,3781.64,3,Month-to-month,Electronic check,No,1
+19,36,70.93,2563.07,0,Month-to-month,Electronic check,Yes,0
+43,34,37.69,1283.34,1,One year,Bank transfer,No,0
+24,24,33.39,807.99,0,Two year,Credit card,Yes,0
+51,55,92.37,5078.92,4,One year,Electronic check,No,0
+46,8,77.04,614.57,2,Month-to-month,Electronic check,No,0
+34,26,52.26,1381.28,3,Month-to-month,Credit card,No,0
+67,25,58.96,1506.05,0,One year,Credit card,No,0
+49,5,69.05,337.27,4,Month-to-month,Credit card,No,0
+59,13,57.94,738.66,1,Month-to-month,Credit card,No,0
+29,23,89.41,2096.2,1,Two year,Bank transfer,No,0
+40,16,53.97,866.15,1,Two year,Bank transfer,No,0
+33,25,27.67,685.77,2,Two year,Credit card,No,0
+49,26,75.52,1938.03,3,Month-to-month,Electronic check,Yes,1
+45,11,80.42,921.93,1,Month-to-month,Credit card,No,0
+37,11,33.32,368.77,1,One year,Credit card,Yes,0
+23,11,32.45,368.66,1,Two year,Bank transfer,Yes,0
+19,42,50.86,2152.6,1,Month-to-month,Electronic check,Yes,0
+31,56,34.84,1954.7,2,Two year,Electronic check,Yes,0
+66,15,73.98,1117.23,1,One year,Bank transfer,Yes,0
+41,31,73.81,2305.73,2,Month-to-month,Credit card,Yes,1
+46,53,80.07,4238.47,1,Month-to-month,Bank transfer,Yes,0
+24,30,42.02,1262.51,0,Month-to-month,Electronic check,Yes,1
+23,59,41.21,2468.84,1,Month-to-month,Credit card,Yes,0
+21,3,71.8,210.93,0,One year,Electronic check,Yes,1
+59,47,73.44,3437.16,1,Month-to-month,Bank transfer,Yes,1
+30,32,45.67,1460.84,4,Two year,Bank transfer,No,0
+44,8,29.68,255.82,1,Month-to-month,Bank transfer,Yes,0
+50,34,86.71,2923.78,0,Month-to-month,Electronic check,Yes,1
+41,54,35.3,1917.39,2,Month-to-month,Credit card,Yes,0
+28,45,80.74,3616.67,3,Month-to-month,Bank transfer,No,0
+53,58,55.4,3220.42,1,One year,Electronic check,Yes,0
+58,8,74.32,585.06,1,One year,Electronic check,Yes,1
+65,4,83.99,313.75,4,One year,Credit card,Yes,0
+51,20,43.67,870.67,4,Month-to-month,Credit card,Yes,1
+18,2,45.93,78.49,0,Month-to-month,Electronic check,Yes,1
+49,58,72.19,4174.03,1,Two year,Bank transfer,No,0
+21,6,66.86,406.16,3,Month-to-month,Electronic check,No,1
+42,52,58.55,3054.6,3,Month-to-month,Bank transfer,Yes,0
+56,6,57.53,347.4,0,One year,Bank transfer,No,0
+47,16,48.88,815.52,0,One year,Credit card,Yes,0
+49,22,89.11,1959.17,2,Two year,Credit card,Yes,0
+42,38,74.54,2817.43,1,Month-to-month,Bank transfer,No,0
+27,38,39.73,1483.82,1,Two year,Credit card,Yes,0
+49,54,70.31,3795.47,1,Two year,Credit card,Yes,0
+31,38,44.83,1721.29,3,Month-to-month,Bank transfer,Yes,0
+53,5,76.25,387.41,0,Month-to-month,Bank transfer,Yes,0
+62,14,55.7,763.55,1,Two year,Credit card,Yes,0
+65,24,86.74,2080.41,2,Month-to-month,Electronic check,No,0
+20,9,54.37,474.46,2,Month-to-month,Bank transfer,Yes,1
+35,9,26.15,235.68,1,Two year,Electronic check,No,0
+68,18,39.34,713.44,0,Month-to-month,Electronic check,Yes,0
+40,44,36.29,1614.28,1,Month-to-month,Electronic check,Yes,0
+48,1,48.99,42.42,0,Two year,Bank transfer,No,0
+54,48,63.22,3031.68,1,One year,Electronic check,No,0
+40,24,28.19,676.98,1,Month-to-month,Credit card,Yes,0
+51,27,68.36,1842.14,0,Month-to-month,Electronic check,Yes,0
+69,50,48.41,2403.26,2,Two year,Credit card,Yes,0
+58,49,31.57,1538.86,0,One year,Electronic check,No,0
+56,30,39.58,1153.88,1,One year,Credit card,No,0
+46,51,51.05,2584.3,3,Month-to-month,Credit card,Yes,0
+22,24,59.89,1426.35,1,Month-to-month,Bank transfer,Yes,0
+62,42,51.14,2149.85,2,Month-to-month,Credit card,No,0
+55,32,48.47,1516.78,2,Month-to-month,Electronic check,No,0
+18,31,27.6,841.95,4,Month-to-month,Electronic check,No,1
+30,33,82.06,2692.32,2,Month-to-month,Credit card,Yes,0
+44,28,64.23,1838.08,3,One year,Bank transfer,Yes,1
+20,14,34.95,497.0,1,Month-to-month,Credit card,Yes,0
+25,22,89.79,1982.33,1,One year,Electronic check,No,0
+55,15,45.03,690.44,1,Month-to-month,Electronic check,Yes,0
+62,41,79.52,3249.21,1,Month-to-month,Bank transfer,No,0
+67,35,45.41,1604.35,1,Month-to-month,Bank transfer,No,0
+30,30,40.12,1208.18,1,Month-to-month,Electronic check,Yes,1
+52,17,42.96,732.88,3,Month-to-month,Bank transfer,No,0
+21,51,36.68,1881.68,0,Month-to-month,Electronic check,No,0
+50,16,70.63,1148.82,2,Month-to-month,Bank transfer,Yes,0
+45,13,85.4,1082.08,1,Month-to-month,Bank transfer,Yes,1
+61,30,93.93,2817.0,3,Month-to-month,Bank transfer,No,1
+25,20,73.67,1516.65,1,Month-to-month,Credit card,Yes,0
+60,54,68.29,3707.85,0,Month-to-month,Electronic check,Yes,0
+20,34,44.61,1521.26,2,Month-to-month,Credit card,No,0
+27,51,77.35,3936.43,0,Month-to-month,Credit card,Yes,0
+23,3,82.51,237.86,2,Month-to-month,Credit card,Yes,1
+44,26,40.04,1070.39,0,One year,Bank transfer,Yes,0
+20,28,81.31,2283.83,4,One year,Bank transfer,No,1
+40,2,56.85,100.06,0,Two year,Electronic check,Yes,0
+65,14,69.81,989.02,1,Month-to-month,Electronic check,Yes,1
+45,11,72.11,786.26,1,Month-to-month,Credit card,Yes,0
+64,15,88.37,1314.19,0,Month-to-month,Bank transfer,Yes,0
+32,29,25.29,726.75,1,Month-to-month,Credit card,No,0
+70,27,52.97,1418.03,1,One year,Credit card,No,0
+28,9,73.63,638.47,2,One year,Electronic check,Yes,0
+21,52,79.97,4169.14,1,One year,Credit card,Yes,0
+48,18,38.66,696.45,0,Month-to-month,Electronic check,Yes,0
+54,13,91.94,1163.8,0,Month-to-month,Bank transfer,Yes,1
+59,20,88.22,1716.34,3,Month-to-month,Credit card,No,0
+36,12,54.35,660.95,1,One year,Electronic check,Yes,0
+55,36,71.29,2588.55,0,Month-to-month,Credit card,No,0
+63,36,89.62,3265.31,3,Two year,Bank transfer,Yes,0
+36,20,46.69,931.5,3,One year,Electronic check,Yes,0
+65,49,49.51,2429.51,1,Two year,Bank transfer,Yes,0
+20,59,59.53,3495.11,1,Month-to-month,Bank transfer,No,0
+51,1,40.49,20.0,1,Month-to-month,Bank transfer,No,0
+38,59,36.2,2138.39,1,Month-to-month,Bank transfer,Yes,0
+27,25,35.38,874.62,3,Month-to-month,Bank transfer,Yes,1
+41,43,50.88,2190.85,1,Two year,Electronic check,Yes,0
+58,52,49.13,2560.68,1,Two year,Credit card,No,0
+31,44,58.74,2562.9,2,Month-to-month,Credit card,Yes,1
+56,57,46.42,2662.11,5,Month-to-month,Electronic check,No,1
+49,24,37.56,911.03,1,One year,Credit card,Yes,0
+34,15,90.11,1377.82,1,Month-to-month,Electronic check,No,1
+56,55,57.58,3179.72,0,Month-to-month,Electronic check,No,0
+41,28,79.21,2207.29,0,Month-to-month,Electronic check,Yes,0
+26,45,37.03,1658.45,1,Month-to-month,Bank transfer,Yes,0
+32,28,39.04,1092.13,2,Two year,Credit card,Yes,0
+71,22,55.18,1196.27,0,Two year,Credit card,No,0
+71,51,91.45,4675.29,1,Month-to-month,Credit card,No,0
+66,44,70.79,3117.05,1,Month-to-month,Electronic check,Yes,0
+37,43,58.92,2564.47,2,One year,Credit card,No,0
+44,4,80.77,315.64,0,Two year,Bank transfer,No,0
+59,57,83.9,4775.23,0,One year,Credit card,Yes,0
+38,11,66.59,758.25,0,One year,Electronic check,No,0
+32,29,41.33,1211.44,1,One year,Credit card,Yes,0
+60,22,62.14,1348.97,4,Two year,Electronic check,Yes,0
+62,13,80.42,1033.0,1,Month-to-month,Credit card,Yes,1
+24,17,41.5,714.37,3,Two year,Credit card,Yes,0
+47,13,92.47,1195.44,0,Two year,Bank transfer,Yes,1
+60,23,54.26,1245.76,3,Month-to-month,Credit card,Yes,1
+40,56,47.87,2674.82,0,Two year,Credit card,Yes,0
+21,21,94.17,2014.13,0,Month-to-month,Credit card,No,0
+26,45,65.74,2939.15,0,Month-to-month,Electronic check,No,0
+55,31,84.33,2595.56,1,Month-to-month,Electronic check,Yes,1
+65,36,27.39,984.24,2,One year,Credit card,No,0
+24,31,39.67,1236.77,2,One year,Electronic check,No,0
+57,36,40.46,1450.64,1,Two year,Credit card,Yes,0
+71,33,88.58,2898.71,0,Month-to-month,Credit card,Yes,1
+23,37,26.95,993.39,0,One year,Credit card,Yes,0
+58,18,92.21,1645.69,3,One year,Bank transfer,Yes,0
+42,9,47.99,450.25,1,Month-to-month,Bank transfer,Yes,1
+30,29,92.05,2685.68,5,One year,Credit card,Yes,1
+24,12,34.54,403.42,3,Month-to-month,Credit card,Yes,1
+23,26,27.91,720.62,1,One year,Electronic check,Yes,0
+36,59,48.83,2895.36,1,Month-to-month,Credit card,Yes,0
+26,55,90.12,4974.22,0,One year,Credit card,No,0
+61,35,47.43,1647.1,3,Month-to-month,Electronic check,Yes,0
+63,41,60.28,2493.79,2,Month-to-month,Credit card,Yes,0
+46,30,86.86,2620.82,1,Two year,Electronic check,No,0
+65,44,34.27,1539.41,1,Month-to-month,Electronic check,No,0
+39,30,89.31,2694.0,3,One year,Credit card,Yes,0
+60,12,39.95,454.58,1,Month-to-month,Electronic check,No,1
+62,38,84.14,3199.21,5,Two year,Bank transfer,Yes,0
+57,35,29.57,1039.91,2,One year,Bank transfer,Yes,0
+56,1,31.07,37.47,1,Month-to-month,Bank transfer,Yes,1
+59,13,56.5,746.17,3,Month-to-month,Electronic check,Yes,1
+52,4,48.95,192.03,3,Month-to-month,Bank transfer,Yes,1
+34,33,30.92,1024.4,1,Two year,Credit card,No,0
+47,24,86.42,2070.58,1,Month-to-month,Electronic check,Yes,1
+34,6,52.83,287.26,1,Month-to-month,Credit card,No,1
+55,18,30.44,543.52,2,One year,Bank transfer,Yes,0
+57,41,31.58,1278.4,2,Month-to-month,Credit card,No,0
+59,48,47.39,2283.03,0,Month-to-month,Bank transfer,No,0
+58,41,91.02,3764.38,1,Two year,Electronic check,No,0
+26,19,51.61,982.05,2,Month-to-month,Bank transfer,Yes,0
+26,46,56.32,2590.45,0,Two year,Bank transfer,Yes,0
+40,45,74.62,3356.73,1,Month-to-month,Credit card,Yes,0
+69,5,60.2,297.97,1,Month-to-month,Bank transfer,Yes,1
+63,26,71.65,1861.39,3,Two year,Credit card,Yes,0
+60,17,46.29,786.7,4,One year,Credit card,Yes,0
+56,20,35.35,721.44,0,Month-to-month,Credit card,No,0
+56,17,44.51,755.84,0,Two year,Credit card,No,0
+63,17,89.56,1518.2,2,Month-to-month,Credit card,Yes,1
+34,35,88.88,3096.42,0,Month-to-month,Electronic check,Yes,0
+70,30,67.65,2023.4,0,Two year,Electronic check,Yes,0
+35,23,75.49,1740.41,2,One year,Credit card,Yes,0
+40,44,35.68,1587.03,1,Month-to-month,Credit card,Yes,0
+33,40,91.67,3669.96,2,One year,Electronic check,No,1
+36,32,77.95,2500.68,2,Month-to-month,Electronic check,No,1
+55,21,35.08,740.03,2,One year,Credit card,Yes,0
+66,29,76.57,2198.55,3,Two year,Electronic check,Yes,0
+20,46,45.61,2093.99,5,One year,Credit card,Yes,0
+20,9,88.43,806.24,2,Two year,Electronic check,Yes,0
+49,13,93.58,1225.51,2,Month-to-month,Electronic check,Yes,1
+68,21,52.8,1112.91,2,Month-to-month,Electronic check,No,1
+32,17,74.64,1264.73,1,One year,Credit card,Yes,1
+24,46,56.24,2600.84,0,Two year,Bank transfer,Yes,0
+58,51,79.86,4066.27,1,Month-to-month,Credit card,Yes,0
+23,55,86.74,4797.77,3,Month-to-month,Credit card,No,1
+52,42,66.32,2786.46,1,Month-to-month,Bank transfer,No,1
+49,51,25.58,1319.93,1,One year,Electronic check,No,0
+22,14,81.23,1127.88,1,Month-to-month,Credit card,Yes,0
+24,59,39.79,2345.89,1,One year,Bank transfer,No,0
+38,33,66.07,2188.88,1,Month-to-month,Electronic check,Yes,0
+36,24,33.09,793.42,1,Two year,Electronic check,Yes,0
+20,47,41.19,1927.12,2,Month-to-month,Electronic check,No,0
+41,57,87.78,5035.69,0,Month-to-month,Electronic check,Yes,0
+41,14,71.71,1011.06,0,Month-to-month,Credit card,Yes,0
+63,54,65.19,3530.85,3,One year,Credit card,No,0
+55,28,67.92,1885.03,3,Month-to-month,Electronic check,No,1
+70,52,87.66,4554.92,1,Two year,Credit card,Yes,0
+18,51,93.53,4763.57,2,Two year,Bank transfer,No,0
+24,57,66.56,3788.55,0,Month-to-month,Credit card,No,0
+57,20,26.5,520.1,1,Month-to-month,Credit card,Yes,0
+47,47,56.09,2651.57,1,Month-to-month,Electronic check,No,0
+51,21,84.0,1760.0,2,Month-to-month,Credit card,Yes,1
+69,56,57.47,3243.67,1,Month-to-month,Bank transfer,Yes,0
+36,22,48.15,1065.5,1,Month-to-month,Bank transfer,No,0
+18,33,69.07,2276.19,1,Two year,Credit card,Yes,1
+19,25,28.64,709.86,2,Month-to-month,Bank transfer,Yes,0
+28,52,40.85,2092.0,0,Month-to-month,Credit card,Yes,0
+40,2,44.96,101.87,1,One year,Electronic check,Yes,0
+20,36,38.38,1351.22,5,One year,Electronic check,Yes,0
+56,6,50.27,308.95,1,Two year,Electronic check,Yes,0
+30,11,67.23,739.7,1,Month-to-month,Electronic check,No,0
+51,27,75.69,2043.53,0,One year,Electronic check,Yes,0
+33,43,58.78,2538.87,0,Month-to-month,Credit card,No,0
+60,43,44.41,1920.54,2,Month-to-month,Bank transfer,No,0
+25,13,28.66,363.97,2,Month-to-month,Credit card,No,0
+19,21,33.32,717.72,2,Month-to-month,Bank transfer,No,0
+68,8,71.26,564.52,1,Month-to-month,Electronic check,No,1
+63,30,79.51,2388.47,1,Month-to-month,Credit card,Yes,0
+71,29,25.14,735.11,1,Month-to-month,Credit card,Yes,0
+22,5,64.41,335.22,2,Two year,Bank transfer,No,0
+60,24,55.8,1350.19,2,Month-to-month,Credit card,No,1
+57,42,94.31,3974.49,1,One year,Electronic check,No,0
+19,50,41.88,2101.09,3,One year,Electronic check,Yes,0
+23,55,49.51,2704.0,3,Month-to-month,Electronic check,Yes,1
+21,5,92.78,461.84,2,Two year,Credit card,Yes,1
+46,42,70.02,2954.36,0,One year,Bank transfer,No,0
+68,23,80.99,1831.76,2,Two year,Credit card,Yes,0
+20,17,76.75,1297.18,1,Month-to-month,Bank transfer,Yes,1
+45,50,45.18,2241.74,2,One year,Electronic check,No,0
+69,12,65.94,812.2,1,Month-to-month,Bank transfer,Yes,0
+32,14,69.42,982.29,0,Two year,Electronic check,No,0
+30,2,45.93,86.02,0,One year,Bank transfer,Yes,0
+22,24,44.04,1081.3,3,Two year,Bank transfer,Yes,0
+41,24,77.69,1864.16,2,Month-to-month,Electronic check,Yes,0
+31,3,63.89,214.04,1,Month-to-month,Electronic check,Yes,1
+36,28,30.9,862.12,4,One year,Electronic check,No,0
+54,52,52.13,2708.58,1,One year,Electronic check,Yes,0
+22,6,43.87,255.4,0,One year,Credit card,No,0
+43,24,42.36,1039.0,3,Two year,Credit card,Yes,0
+40,26,86.67,2264.11,1,One year,Credit card,Yes,0
+58,39,40.43,1577.57,1,Month-to-month,Electronic check,No,0
+25,56,68.55,3843.08,2,Month-to-month,Electronic check,Yes,0
+60,23,69.94,1618.77,2,Month-to-month,Credit card,Yes,1
+20,58,64.15,3726.54,3,Month-to-month,Electronic check,Yes,1
+37,45,79.25,3614.25,3,Month-to-month,Credit card,Yes,1
+37,14,40.58,580.78,1,One year,Bank transfer,No,0
+22,48,48.25,2329.91,2,One year,Credit card,Yes,0
+61,32,44.59,1423.33,0,Month-to-month,Credit card,No,0
+66,14,58.11,810.07,2,Month-to-month,Electronic check,Yes,0
+43,59,90.8,5355.56,0,Month-to-month,Credit card,No,0
+34,44,36.81,1597.91,0,Two year,Electronic check,No,0
+19,26,29.86,781.33,0,Month-to-month,Bank transfer,No,0
+69,38,93.02,3530.69,1,One year,Bank transfer,Yes,0
+20,23,27.48,619.28,2,Two year,Electronic check,No,0
+27,23,67.35,1551.2,2,Month-to-month,Electronic check,No,0
+55,33,29.14,970.72,1,One year,Electronic check,Yes,0
+19,49,59.19,2908.95,1,One year,Electronic check,No,0
+42,6,37.91,241.16,1,Month-to-month,Bank transfer,Yes,1
+38,25,69.62,1712.41,3,Month-to-month,Electronic check,No,1
+35,28,76.71,2142.59,1,Month-to-month,Electronic check,Yes,1
+66,4,29.05,112.3,1,Month-to-month,Credit card,No,0
+71,59,27.39,1612.0,2,One year,Credit card,Yes,0
+39,10,70.12,713.98,1,Month-to-month,Credit card,No,0
+51,5,86.92,404.74,1,Month-to-month,Bank transfer,Yes,1
+59,21,84.7,1777.28,3,One year,Bank transfer,Yes,0
+62,49,89.94,4401.35,0,Month-to-month,Bank transfer,No,0
+54,31,52.7,1667.67,1,Month-to-month,Credit card,No,0
+56,10,67.42,659.64,2,Month-to-month,Credit card,Yes,0
+47,12,75.21,899.29,2,Two year,Electronic check,Yes,0
+50,48,43.15,2090.14,1,Month-to-month,Electronic check,Yes,1
+23,22,64.65,1399.35,0,One year,Credit card,Yes,0
+30,31,72.51,2276.42,3,Month-to-month,Electronic check,No,1
+37,6,27.48,176.19,2,One year,Credit card,Yes,0
+51,1,79.68,78.81,2,One year,Bank transfer,No,0
+30,18,53.51,983.78,3,One year,Electronic check,Yes,0
+66,32,29.68,951.87,1,Two year,Electronic check,No,0
+59,26,74.12,1904.26,0,Month-to-month,Bank transfer,No,0
+39,7,60.54,414.96,0,Two year,Bank transfer,Yes,0
+38,29,66.74,1920.66,4,Month-to-month,Credit card,No,0
+31,6,69.18,423.16,0,One year,Credit card,No,0
+53,32,36.11,1167.17,1,Two year,Bank transfer,Yes,1
+22,1,31.38,26.68,1,Month-to-month,Credit card,No,0
+70,41,51.51,2111.01,1,Two year,Credit card,No,0
+37,56,65.61,3687.24,3,One year,Electronic check,Yes,0
+59,34,60.14,2033.13,2,One year,Credit card,No,0
+57,18,35.06,652.78,2,One year,Credit card,Yes,0
+29,16,31.66,511.33,2,Month-to-month,Bank transfer,Yes,0
+64,56,36.73,2055.62,1,Two year,Electronic check,Yes,0
+57,5,79.61,379.44,1,Month-to-month,Electronic check,Yes,1
+46,14,57.96,816.07,4,Month-to-month,Electronic check,No,0
+52,52,71.25,3712.72,3,Month-to-month,Bank transfer,Yes,0
+67,48,84.57,4050.82,1,Two year,Bank transfer,No,0
+55,21,94.1,1992.0,1,One year,Credit card,Yes,0
+68,11,44.63,492.3,2,Month-to-month,Credit card,Yes,0
+29,21,57.81,1223.13,0,Month-to-month,Electronic check,No,0
+64,46,92.31,4260.54,1,Two year,Electronic check,Yes,0
+29,17,27.8,432.14,1,Two year,Electronic check,Yes,0
+37,44,55.64,2433.27,1,Two year,Bank transfer,No,0
+43,33,70.93,2347.69,4,Month-to-month,Credit card,No,1
+50,23,26.46,588.42,4,Two year,Electronic check,No,0
+58,42,86.36,3627.01,0,One year,Credit card,No,0
+55,54,31.89,1755.92,2,One year,Credit card,Yes,0
+45,51,35.26,1798.67,1,Month-to-month,Bank transfer,No,0
+48,26,62.36,1627.01,0,Month-to-month,Electronic check,No,1
+46,52,53.93,2805.9,3,Two year,Electronic check,No,0
+67,43,84.87,3650.58,3,Month-to-month,Credit card,Yes,0
+40,25,29.13,707.98,3,Two year,Bank transfer,Yes,0
+28,34,61.86,2100.15,2,Month-to-month,Electronic check,No,0
+35,37,56.58,2115.5,1,One year,Credit card,Yes,0
+23,54,37.59,2033.43,3,Month-to-month,Credit card,No,0
+39,19,33.85,657.79,1,Two year,Bank transfer,Yes,0
+22,46,83.45,3847.7,1,Month-to-month,Bank transfer,Yes,0
+23,25,25.68,666.2,0,One year,Credit card,No,0
+67,56,90.62,5075.05,1,Month-to-month,Electronic check,Yes,1
+47,7,27.52,195.14,0,Month-to-month,Electronic check,No,0
+59,19,48.93,913.1,2,Month-to-month,Bank transfer,No,0
+70,41,57.83,2364.6,1,Month-to-month,Electronic check,Yes,1
+56,55,79.11,4382.65,0,One year,Electronic check,Yes,0
+40,5,79.53,403.5,1,One year,Electronic check,Yes,1
+63,30,40.57,1217.22,1,Month-to-month,Bank transfer,Yes,0
+64,44,33.33,1447.33,2,Two year,Bank transfer,Yes,0
+28,39,25.63,1006.9,0,Month-to-month,Electronic check,Yes,0
+19,34,72.79,2473.87,3,One year,Bank transfer,Yes,0
+31,5,60.5,289.1,0,Two year,Bank transfer,Yes,0
+26,35,29.48,1021.37,2,Month-to-month,Credit card,No,0
+44,30,68.8,2072.67,2,Two year,Electronic check,Yes,0
+34,52,80.97,4219.22,3,One year,Credit card,Yes,0
+18,51,81.3,4129.26,2,Month-to-month,Bank transfer,No,0
+35,53,60.76,3239.56,0,Month-to-month,Bank transfer,No,0
+38,31,55.04,1703.88,2,One year,Credit card,Yes,0
+20,55,63.18,3488.25,1,Month-to-month,Electronic check,No,1
+71,14,36.13,493.06,2,One year,Credit card,No,0
+38,25,86.77,2154.76,0,Month-to-month,Bank transfer,Yes,1
+71,15,75.47,1143.26,2,Month-to-month,Electronic check,Yes,1
+56,44,71.96,3177.02,2,Two year,Electronic check,No,0
+48,18,54.95,989.48,4,Month-to-month,Credit card,No,0
+67,8,52.35,408.44,4,Month-to-month,Credit card,Yes,1
+44,14,56.79,780.14,1,Two year,Credit card,No,0
+69,25,93.77,2331.95,1,Month-to-month,Electronic check,No,0
+42,13,41.97,524.39,1,Month-to-month,Electronic check,Yes,0
+39,36,37.61,1370.12,1,Month-to-month,Bank transfer,Yes,0
+56,9,75.14,688.04,3,One year,Bank transfer,No,0
+70,1,71.13,71.06,1,Two year,Credit card,Yes,1
+28,33,42.29,1409.15,0,One year,Electronic check,Yes,0
+50,4,70.56,263.2,3,Month-to-month,Bank transfer,No,1
+37,46,35.0,1608.29,1,Month-to-month,Bank transfer,Yes,0
+31,4,33.68,134.86,2,Month-to-month,Electronic check,No,0
+23,32,54.12,1754.3,0,Month-to-month,Electronic check,No,0
+24,7,93.82,673.15,5,One year,Credit card,Yes,1
+45,35,34.05,1196.54,4,Two year,Electronic check,Yes,0
+46,2,56.29,106.3,3,One year,Credit card,Yes,0
+24,9,57.51,524.25,1,Two year,Electronic check,Yes,0
+59,13,94.08,1226.9,2,Month-to-month,Credit card,No,0
+51,55,68.41,3762.03,2,Two year,Electronic check,No,0
+25,49,66.68,3233.89,0,Month-to-month,Bank transfer,No,0
+41,25,70.86,1788.88,1,One year,Bank transfer,Yes,0
+44,38,84.31,3215.88,1,Month-to-month,Credit card,Yes,0
+32,57,82.73,4749.13,0,Two year,Bank transfer,No,0
+39,35,73.54,2558.31,1,Two year,Credit card,Yes,0
+57,58,88.46,5105.89,3,One year,Bank transfer,No,0
+33,53,58.03,3076.29,0,Two year,Electronic check,Yes,0
+18,6,85.67,519.1,0,Month-to-month,Credit card,No,0
+59,52,46.85,2455.08,4,One year,Credit card,No,1
+69,19,67.51,1291.02,2,Month-to-month,Electronic check,Yes,1
+20,14,41.08,571.86,2,Two year,Electronic check,Yes,0
+40,54,29.22,1553.06,1,Two year,Credit card,Yes,0
+37,4,53.64,222.15,3,Two year,Credit card,No,1
+57,17,32.36,559.07,0,Month-to-month,Bank transfer,Yes,1
+31,4,77.1,300.26,0,Two year,Credit card,No,0
+23,24,92.74,2210.24,1,Two year,Credit card,Yes,0
+62,56,73.47,4109.65,1,Month-to-month,Electronic check,No,0
+33,23,75.5,1751.52,3,Month-to-month,Credit card,No,1
+29,39,46.17,1784.1,2,Month-to-month,Credit card,Yes,0
+24,9,35.5,332.89,1,One year,Electronic check,Yes,1
+54,32,47.23,1520.22,2,Month-to-month,Bank transfer,Yes,0
+30,47,32.88,1574.58,2,Two year,Credit card,No,0
+31,17,93.14,1606.96,0,One year,Electronic check,Yes,0
+47,43,28.3,1203.41,0,Month-to-month,Electronic check,Yes,0
+39,3,90.67,258.15,0,Month-to-month,Electronic check,Yes,1
+64,56,75.43,4233.84,3,Two year,Electronic check,Yes,1
+61,24,75.3,1816.22,1,One year,Credit card,Yes,0
+46,41,59.98,2457.01,2,One year,Bank transfer,No,0
+38,6,72.93,405.64,5,Month-to-month,Electronic check,Yes,1
+24,52,55.76,2886.49,1,Two year,Credit card,Yes,0
+32,46,45.47,2114.05,0,Month-to-month,Electronic check,No,0
+37,28,40.84,1146.83,1,One year,Bank transfer,No,0
+33,47,64.72,3004.86,2,Month-to-month,Electronic check,Yes,0
+61,28,60.3,1655.76,1,Two year,Bank transfer,Yes,0
+51,42,73.67,3091.5,1,One year,Electronic check,No,0
+51,51,29.2,1498.87,1,One year,Credit card,No,0
+29,56,60.2,3372.73,2,Two year,Credit card,Yes,0
+58,54,57.01,3063.8,3,Two year,Bank transfer,Yes,0
+62,54,85.73,4611.99,2,Month-to-month,Credit card,No,0
+61,28,44.16,1234.82,1,Two year,Credit card,Yes,0
+65,16,92.5,1472.56,2,One year,Electronic check,Yes,1
+47,8,77.5,611.01,1,Month-to-month,Electronic check,Yes,1
+21,34,34.45,1176.65,0,Month-to-month,Bank transfer,No,0
+57,3,33.08,115.17,2,Month-to-month,Credit card,No,1
+64,34,51.11,1718.49,1,One year,Electronic check,Yes,0
+31,4,77.28,336.65,1,Month-to-month,Bank transfer,Yes,0
+56,52,66.46,3453.85,1,Month-to-month,Electronic check,No,1
+21,48,54.92,2638.88,0,Two year,Credit card,No,0
+69,50,76.56,3823.82,2,Month-to-month,Electronic check,No,0
+50,4,30.92,104.34,3,One year,Bank transfer,Yes,0
+64,7,35.46,246.18,1,Two year,Bank transfer,Yes,0
+26,5,27.65,164.55,1,Month-to-month,Electronic check,No,0
+27,3,51.26,153.75,1,Two year,Credit card,Yes,0
+31,54,31.09,1670.48,3,Month-to-month,Electronic check,Yes,1
+69,6,33.87,203.77,0,Month-to-month,Electronic check,No,0
+33,56,93.73,5259.57,1,Month-to-month,Credit card,Yes,0
+23,13,66.25,854.33,1,Two year,Bank transfer,No,0
+51,52,33.32,1749.66,6,One year,Bank transfer,Yes,0
+65,40,84.12,3371.48,4,Month-to-month,Bank transfer,Yes,0
+47,43,56.81,2446.58,1,One year,Credit card,Yes,0
+33,9,65.64,584.05,0,Month-to-month,Electronic check,Yes,0
+43,2,42.59,82.87,1,Month-to-month,Credit card,No,0
+70,51,46.86,2389.84,1,Month-to-month,Credit card,Yes,1
+54,21,33.51,711.34,2,Two year,Bank transfer,No,0
+61,51,71.23,3641.8,1,Month-to-month,Credit card,Yes,0
+64,38,56.76,2166.55,3,Month-to-month,Credit card,No,0
+48,18,77.97,1405.34,0,Month-to-month,Bank transfer,No,0
+22,42,79.74,3362.57,0,Two year,Credit card,No,0
+68,15,55.47,821.23,1,Month-to-month,Credit card,Yes,0
+62,23,85.76,1963.21,3,Month-to-month,Electronic check,Yes,1
+23,54,26.89,1460.94,2,Month-to-month,Credit card,Yes,0
+59,35,33.61,1170.35,2,Two year,Bank transfer,Yes,0
+59,8,65.81,533.75,4,Month-to-month,Bank transfer,No,1
+32,1,25.17,36.01,0,Month-to-month,Electronic check,Yes,0
+65,7,53.51,390.0,0,Month-to-month,Electronic check,Yes,1
+21,8,30.98,243.04,2,Month-to-month,Electronic check,Yes,0
+69,13,49.91,653.49,2,One year,Electronic check,Yes,1
+18,29,32.07,938.88,2,One year,Credit card,Yes,1
+41,3,73.87,233.91,0,Month-to-month,Electronic check,Yes,1
+34,15,64.48,952.29,1,One year,Credit card,Yes,1
+60,52,81.13,4243.61,1,Month-to-month,Bank transfer,No,0
+38,3,68.18,175.0,1,Month-to-month,Electronic check,No,1
+42,25,72.25,1804.06,2,One year,Electronic check,No,0
+58,16,77.99,1241.47,5,One year,Electronic check,Yes,1
+43,54,47.43,2553.62,1,One year,Bank transfer,Yes,0
+58,45,64.43,2894.48,2,One year,Electronic check,Yes,0
+66,50,28.12,1406.49,1,Month-to-month,Electronic check,No,0
+28,28,56.54,1594.57,3,Two year,Bank transfer,Yes,0
+32,25,58.14,1477.48,2,Two year,Credit card,No,1
+64,36,76.14,2704.32,0,Month-to-month,Credit card,No,0
+51,57,55.53,3177.05,0,Month-to-month,Electronic check,Yes,0
+19,29,64.16,1851.79,1,Month-to-month,Credit card,No,0
+26,43,34.57,1483.17,1,Month-to-month,Credit card,Yes,0
+32,41,31.39,1309.65,0,Month-to-month,Credit card,No,0
+55,23,35.69,817.38,2,Month-to-month,Bank transfer,Yes,0
+46,5,26.51,138.91,3,One year,Bank transfer,Yes,0
+34,45,77.95,3519.98,2,Month-to-month,Credit card,No,1
+35,39,77.01,3007.73,0,Month-to-month,Electronic check,No,0
+45,9,32.39,307.94,1,One year,Electronic check,No,0
+51,20,80.31,1612.73,1,Two year,Credit card,Yes,0
+32,3,74.09,220.08,0,One year,Electronic check,No,0
+69,26,65.73,1729.23,0,Month-to-month,Electronic check,No,0
+39,49,44.6,2191.11,1,Month-to-month,Credit card,Yes,0
+43,32,30.07,959.5,2,Two year,Electronic check,Yes,0
+50,38,31.7,1198.82,0,Month-to-month,Bank transfer,No,0
+54,51,76.9,3906.04,0,One year,Credit card,No,0
+18,26,73.26,1920.26,1,One year,Electronic check,No,0
+38,53,69.52,3705.67,2,Month-to-month,Bank transfer,No,0
+24,24,71.24,1732.33,1,One year,Electronic check,Yes,0
+30,23,87.2,2003.44,1,Month-to-month,Bank transfer,Yes,0
